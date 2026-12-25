@@ -2,7 +2,9 @@
 
 **一部关于 AI 集体婚礼的中文讽刺动画** · 2 分 05 秒 · 1080p · 普通话配音 · 中文字幕
 
-![《请新人分批上台》封面，司仪看着一拥而上的机器人新人](cover.jpg)
+[![《请新人分批上台》封面，司仪看着一拥而上的机器人新人](cover.jpg)](https://github.com/whbfrog/ai-wedding/releases/latest/download/ai-wedding-1080p.mp4)
+
+**[下载高清短片（MP4，98.4 MB）](https://github.com/whbfrog/ai-wedding/releases/latest/download/ai-wedding-1080p.mp4)**　·　[查看发布页](https://github.com/whbfrog/ai-wedding/releases/latest)　·　[查看封面](cover.jpg)
 
 > “各位来宾，掌声有请两位新人上台！”
 >
